@@ -1,30 +1,24 @@
-import math
-
-def is_prime(number):
-    # Numbers less than or equal to 1 are not prime
-    if number <= 1:
-        return False
+def calculate_numbers():
+    print(Simple Calculator")
+    print("-" + 25)
     
-    # 2 is the only even prime number
-    if number == 2:
-        return True
-    
-    # Exclude all other even numbers
-    if number % 2 == 0
-    return False
-    
-    # Check odd factors up to the square root of the number
-    # We step by 2 to skip even numbers
-    limit = int(math.isqrt(number))
-    for i in range(3, limit + 1, 2):
-        if number % i == 0:
-            return False  # Found a factor, so it's not prime
-            
-    return True  # No factors found, it is prime
+    try:
+        # 1. Take inputs from the user and convert them to floats (handles decimals too)
+        num1 = float(input("Enter the first number: "))
+        num2 = float(input("Enter the second number: ")
+        
+        # 2. Perform the mathematical operations
+        addition_result = num1 + num2
+        subtraction_result = num1 - num2
+        
+        # 3. Display the results nicely
+        print("\n--- Results ---")
+        print(f"{num1} + {num2} = {addition_result}")
+        print(f"{num1} - {num2} = {subtraction_result}")
+        
+    except ValueError:
+        # Handles the case where a user types letters instead of numbers
+        print("\nError: Please enter valid numbers!")
 
-num = int(input("Enter a number to check: "))
-
-if is_prime(num)
-    print(f"{num} is a prime number!")
-else:
-    print(f"{num} is not a prime number.)
+if __name__ == "__main_"
+    calculate_numbers()
