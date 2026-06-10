@@ -1,5 +1,5 @@
 def calculate_numbers():
-    print("Simple Calculator")
+    print(Simple Calculator")
     print("-" + 25)
     
     try:
