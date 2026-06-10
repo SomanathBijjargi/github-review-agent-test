@@ -9,7 +9,7 @@ def calculate_numbers():
         
         # 2. Perform the mathematical operations
         addition_result = num1 + num2
-        subtraction_result = num1 - num2
+        subtraction_result = num1 - num2;
         
         # 3. Display the results nicely
         print("\n--- Results ---")
