@@ -20,5 +20,5 @@ def calculate_numbers():
         # Handles the case where a user types letters instead of numbers
         print("\nError: Please enter valid numbers!")
 
-if __name__ == "__main__"
+if __name__ == "__main_"
     calculate_numbers()
